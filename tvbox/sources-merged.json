@@ -1,0 +1,148 @@
+{
+  "name": "LibreTV 合并源（TVBox / 影视仓 / OK影视）",
+  "version": 2,
+  "sources": [
+    {
+      "name": "量子资源",
+      "url": "http://cj.lziapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "非凡资源",
+      "url": "http://cj.ffzyapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "优质资源",
+      "url": "https://api.yzzy-api.com/inc/api_mac10.php/provide/vod/at/json"
+    },
+    {
+      "name": "百度资源",
+      "url": "https://api.apibdzy.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "光速资源",
+      "url": "https://api.guangsuapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "金鹰资源",
+      "url": "https://jyzyapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "红牛资源",
+      "url": "https://www.hongniuzy2.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "魔都资源",
+      "url": "https://caiji.moduapi.cc/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "无尽资源",
+      "url": "https://api.wujinapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "新浪资源",
+      "url": "https://api.xinlangapi.com/xinlangapi.php/provide/vod/at/json"
+    },
+    {
+      "name": "豪华资源",
+      "url": "https://hhzyapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "360资源",
+      "url": "https://360zy.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "爱坤资源",
+      "url": "https://ikunzy.vip/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "U酷资源",
+      "url": "https://api.ukuapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "ikun",
+      "url": "https://ikunzyapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "最大资源",
+      "url": "http://zuidazy.me/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "极速",
+      "url": "https://jszyapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "森林资源",
+      "url": "http://slapibf.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "艾旦影视",
+      "url": "http://lovedan.net/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "虎牙资源",
+      "url": "https://www.huyaapi.com/api.php/provide/vod/at/json"
+    },
+    {
+      "name": "速博",
+      "url": "https://subocaiji.com/api.php/provide/vod/at/json"
+    }
+  ],
+  "liveSources": [
+    {
+      "name": "iptv-org 全球",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/index.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": ""
+    },
+    {
+      "name": "iptv-org 中国",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": ""
+    },
+    {
+      "name": "iptv-org 中文",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/languages/zho.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": ""
+    },
+    {
+      "name": "iptv-org 新闻",
+      "type": 0,
+      "url": "https://iptv-org.github.io/iptv/categories/news.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": ""
+    },
+    {
+      "name": "国产直播 (xykt)",
+      "type": 0,
+      "url": "https://xykt-fix.github.io/unf.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": ""
+    },
+    {
+      "name": "臻龙IPTV(全国含港澳台, 339台)",
+      "type": 0,
+      "url": "https://cdn.jsdelivr.net/gh/vbskycn/iptv@master/tv/iptv4.m3u",
+      "playerType": 1,
+      "ua": "okhttp/3.15",
+      "epg": ""
+    }
+  ]
+}
